@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="Red">#FFFF000F</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="StatusBarColor1">#58EDDE</color>
+    <color name="NavigationBarColor1">#58EDDE</color>
+    <color name="StatusBarColor2">#9710E0</color>
+    <color name="NavigationBarColor2">#9710E0</color>
+</resources>
